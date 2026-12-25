@@ -1,0 +1,7 @@
+Clean-copy test 2026-12-24: copied publish-950 to /tmp/clean-950,
+python3 census950.py 2000000 262144 -> MIN n=223 f=0.601780537802728
+MAX n=1954370 f=2.568366825150723 (July 2026 extrema reproduced),
+python3 verify950.py 223 1361 6561020 8573450 -> exact intervals disjoint
+in claimed order, OVERALL PASS.
+FFT-vs-exact sample check (12 values incl. candidates): max deviation
+outside exact intervals 1.1e-16.
